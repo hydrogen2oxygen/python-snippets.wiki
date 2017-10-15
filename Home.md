@@ -1,1 +1,2 @@
-Welcome to the python-snippets wiki!
+# Welcome to the python-snippets wiki!
+## Testing the wiki ...
